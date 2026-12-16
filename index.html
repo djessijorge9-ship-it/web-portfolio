@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Djessi Jorge — Cloud and software engineering</title>
+  <meta name="description" content="Explore Djessi Jorge’s software projects, from a Node.js image filter to an Azure delivery pipeline and a Kubernetes photo service.">
+  <meta name="theme-color" content="#f8f7f2">
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./script.js"></script>
+</head>
+<body id="top">
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="bar">
+    <div class="wrap nav-row">
+      <a href="#top" class="brand" aria-label="Djessi Jorge, back to top"><img src="./assets/mark.svg" width="35" height="35" alt="">Djessi Jorge</a>
+      <button id="toggle" type="button" aria-expanded="false" aria-controls="nav" hidden>Menu <span class="menu-icon" aria-hidden="true"></span></button>
+      <nav id="nav" aria-label="Main">
+        <a href="#about-me">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="https://github.com/djessijorge9-ship-it" class="github">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12 .7A11.5 11.5 0 0 0 8.36 23.1c.58.1.79-.25.79-.56v-2.13c-3.2.69-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.02 1.75 2.69 1.24 3.35.94.1-.74.4-1.24.73-1.53-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.06 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.63 1.6.23 2.77.11 3.06.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.42.36.78 1.06.78 2.14v3.14c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></svg>
+          GitHub <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section id="about-me" class="wrap hero" aria-labelledby="name">
+      <div class="hero-copy">
+        <div class="meta"><span class="signal" aria-hidden="true"></span>Cloud &amp; software engineering</div>
+        <h1 id="name">Djessi Jorge<span>.</span></h1>
+        <h2 class="sr">About me</h2>
+        <p>I build web services and the pipelines that ship them. These projects show how I work with APIs, containers and cloud infrastructure.</p>
+        <div class="actions">
+          <a class="primary" href="#projects">View projects <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <img class="stack" src="./assets/stack.svg" alt="Exploded view of three application layers, with code above a network board and a server." width="540" height="470" fetchpriority="high">
+    </section>
+    <section class="wrap work band" id="projects" aria-labelledby="work-title">
+      <div class="section-top">
+        <h2 id="work-title">Selected projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="aws" aria-pressed="false">AWS</button>
+          <button type="button" data-filter="azure" aria-pressed="false">Azure</button>
+          <button type="button" data-filter="api" aria-pressed="false">APIs</button>
+        </div>
+        <span class="sr" id="count" role="status"></span>
+      </div>
+      <div class="cards">
+        <article data-group="aws api">
+          <figure><a class="enlarge" href="./assets/filter.svg" aria-label="Enlarge the image filter illustration"><img src="./assets/filter.svg" alt="A split mountain image shows the same scene in colour and greyscale." width="640" height="370"></a></figure>
+          <p class="tech">Node.js / Express / AWS</p>
+          <h3>Image filter API</h3>
+          <p>A web service converts an image to a 256 × 256 greyscale JPEG. Each request gets its own temporary file, which the service deletes after sending the result.</p>
+          <a class="text-link" href="https://github.com/djessijorge9-ship-it/nd9990-image-filter">View source <span class="sr">for the image filter</span><span aria-hidden="true">↗</span></a>
+        </article>
+        <article data-group="azure api">
+          <figure><a class="enlarge" href="./assets/pipeline.svg" aria-label="Enlarge the Azure pipeline illustration"><img src="./assets/pipeline.svg" alt="Three linked stages illustrate checking, packaging and deploying the application." width="640" height="370"></a></figure>
+          <p class="tech">Python / Flask / Azure</p>
+          <h3>Azure delivery pipeline</h3>
+          <p>A delivery pipeline tests and packages a machine learning API. After deployment it checks the health endpoint and the homepage before requesting a prediction.</p>
+          <a class="text-link" href="https://github.com/djessijorge9-ship-it/nd082-azure-cicd">View source <span class="sr">for the Azure pipeline</span><span aria-hidden="true">↗</span></a>
+        </article>
+        <article data-group="aws">
+          <figure><a class="enlarge" href="./assets/services.svg" aria-label="Enlarge the photo service illustration"><img src="./assets/services.svg" alt="Four connected components represent the interface, proxy, accounts and photo feed." width="640" height="370"></a></figure>
+          <p class="tech">Docker / Kubernetes / AWS</p>
+          <h3>Photo feed services</h3>
+          <p>I split a starter application into four services. Photos stay private in Amazon S3, and the feed issues temporary links that expire after five minutes.</p>
+          <a class="text-link" href="https://github.com/djessijorge9-ship-it/nd9990-udagram-microservices">View source <span class="sr">for the photo feed</span><span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+    <section class="wrap band split" id="skills" aria-labelledby="skills-title">
+      <div><h2 id="skills-title">Skills</h2><p class="intro">Tools I use to build, test and deploy software.</p></div>
+      <div class="skills-list">
+        <div><h3>Web development</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li></ul></div>
+        <div><h3>APIs &amp; data</h3><ul><li>Python</li><li>Flask</li><li>Express</li><li>PostgreSQL</li></ul></div>
+        <div><h3>Cloud &amp; delivery</h3><ul><li>AWS</li><li>Azure</li><li>Docker</li><li>Kubernetes</li><li>GitHub Actions</li></ul></div>
+      </div>
+    </section>
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="wrap split">
+        <div>
+          <h2 id="contact-title">Get in touch<span>.</span></h2>
+          <p class="intro">Have a question about a project? Draft a message here, then paste it into LinkedIn. Your details stay in this browser until you copy them.</p>
+          <a class="text-link" href="https://www.linkedin.com/in/djessijorge/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span class="sr">(opens in a new tab)</span><span aria-hidden="true">↗</span></a>
+        </div>
+        <form id="contact-form" hidden>
+          <div class="fields">
+            <div><label for="sender">Name</label>
+              <input id="sender" autocomplete="name" required maxlength="80" aria-describedby="sender-error">
+              <small id="sender-error"></small>
+            </div>
+            <div><label for="reply">Email</label>
+              <input id="reply" type="email" autocomplete="email" required maxlength="200" aria-describedby="reply-error">
+              <small id="reply-error"></small>
+            </div>
+          </div>
+          <label for="message">Message</label>
+          <textarea id="message" required rows="4" maxlength="2000" aria-describedby="message-error"></textarea>
+          <small id="message-error"></small>
+          <button type="submit" class="primary">Copy message <span aria-hidden="true">⧉</span></button>
+          <p id="feedback" role="status"></p>
+          <div hidden id="manual"><label for="draft">Select and copy your draft</label><textarea id="draft" rows="5" readonly></textarea></div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© 2026 Djessi Jorge</span><a href="https://djessijorge.com">Full portfolio <span aria-hidden="true">↗</span></a><a href="#top">Back to top ↑</a></footer>
+  <dialog id="lightbox" aria-labelledby="photo-name">
+    <div><h2 id="photo-name">Project detail</h2><button type="button" aria-label="Close image" autofocus>×</button></div>
+    <img alt="" width="640" height="370">
+    <p></p>
+  </dialog>
+</body>
+</html>
